@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="POP IT! — яркие антистресс-игрушки для детей и взрослых.">
+  <title>POP IT!</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="page">
+  <header class="header" id="home">
+    <div class="header__container container">
+      <a class="header__logo" href="#home" aria-label="На главную">НЕ_ПУПЫРКА.РУ</a>
+
+      <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-menu">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+
+      <nav class="header__nav" id="main-menu" aria-label="Основная навигация">
+        <a class="header__link" href="#about">О НАС</a>
+        <a class="header__link" href="#products">СКИДКИ</a>
+        <a class="header__link" href="#contacts">КОНТАКТЫ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__container container">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">POP IT!</h1>
+          <p class="hero__subtitle">Лучшая игрушка-антистресс - бесконечная<br class="hero__break"> пупырчатая пленка!</p>
+          <a class="button button--hero" href="#products">КУПИТЬ</a>
+        </div>
+        <div class="hero__mobile-art" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about__container container">
+        <h2 class="section-title" id="about-title">Что такое Pop it?</h2>
+        <p class="about__text">
+          Pop it дословно переводится как «лопни это». Это детская игра, процесс в которой можно сравнить<br class="desktop-only">
+          с лопанием воздушно-пузырчатой упаковочной плёнки. Но в отличии от плёнки поп-иты можно<br class="desktop-only">
+          давить с характерными ощущениями и звуками «бесконечно»: десятки силиконовых пузырей<br class="desktop-only">
+          просто выдавливаются в другую сторону.
+        </p>
+      </div>
+    </section>
+
+    <section class="products" id="products" aria-labelledby="products-title">
+      <div class="products__container container">
+        <h2 class="section-title products__title" id="products-title">Выбери свой Pop-It!</h2>
+
+        <div class="products__grid">
+          <article class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__image" src="images/square.png" alt="Разноцветный квадратный Pop-It" width="380" height="380">
+            </div>
+            <h3 class="product-card__name">Разноцветный квадратный</h3>
+            <button class="button button--product" type="button" data-buy="Разноцветный квадратный">КУПИТЬ</button>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__image product-card__image--amongus" src="images/amongus.png" alt="Мраморный Pop-It в форме Among Us" width="564" height="564">
+            </div>
+            <h3 class="product-card__name">Among Us, мраморный</h3>
+            <button class="button button--product" type="button" data-buy="Among Us, мраморный">КУПИТЬ</button>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__image" src="images/round.png" alt="Разноцветный круглый Pop-It" width="513" height="514">
+            </div>
+            <h3 class="product-card__name">Разноцветный круглый</h3>
+            <button class="button button--product" type="button" data-buy="Разноцветный круглый">КУПИТЬ</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rules" aria-labelledby="rules-title">
+      <div class="rules__container container">
+        <div class="rules__content">
+          <h2 class="section-title rules__title" id="rules-title">Правила игры</h2>
+          <p class="rules__text">
+            Игроки ходят по очереди и нажимают на пупырки. Нужно обязательно<br class="desktop-only">
+            заканчивать ряд который начали. Нажимать можно максимум на 3 пупырки<br class="desktop-only">
+            одновременно (обязательно должны быть рядом), нельзя нажимать сразу<br class="desktop-only">
+            несколько пупырок, если они не находятся впритык) Задача сделать так, чтобы<br class="desktop-only">
+            соперник сходил последним. Кто ходил последним - тот проиграл!)
+          </p>
+        </div>
+
+        <img class="rules__image" src="images/photo.jpg" alt="Рука играет с разноцветным Pop-It" width="780" height="607">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="footer__container container">
+      <a class="footer__brand" href="#home">НЕ_ПУПЫРКА.РУ</a>
+      <nav class="footer__nav" aria-label="Дополнительная навигация">
+        <a class="footer__link" href="#products">Способы оплаты</a>
+        <a class="footer__link" href="#products">Доставка</a>
+        <a class="footer__link" href="#products">Опт</a>
+        <a class="footer__link" href="mailto:hello@ne-pupyrka.example">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
